@@ -18,7 +18,7 @@
     "@nuxt/ui": "^4.13.1",
     "@standard-schema/spec": "^1.1.0",
     "@takumi-rs/core": "^2.22.1",
-    "@vueuse/nuxt": "^14.4.0",
+    "@vueuse/nuxt": "^15.1.0",
     "nuxt": "^4.7.1",
     "nuxt-og-image": "^7.2.1",
     "tailwindcss": "^4.3.5",
