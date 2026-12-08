@@ -22,7 +22,7 @@ useSeoMeta({
       :title="page.title"
       :description="page.description"
       :ui="{
-        root: 'bg-[radial-gradient(var(--ui-border-accented)_1px,transparent_1px)] bg-size-[24px_24px]',
+        root: 'bg-[radial-gradient(var(--ui-dots)_1px,transparent_1px)] bg-size-[24px_24px]',
         container: 'pt-16 sm:pt-24 lg:pt-30 pb-0 sm:pb-0 lg:pb-0',
         headline: 'mb-7',
         footer: 'mt-9',

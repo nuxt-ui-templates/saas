@@ -45,6 +45,7 @@
   --ui-bg-elevated: var(--ui-color-neutral-100);
   --ui-bg-inverted: var(--ui-color-neutral-950);
   --ui-border-muted: var(--ui-color-neutral-100);
+  --ui-dots: var(--ui-color-neutral-300);
 }
 
 .dark {
@@ -54,4 +55,5 @@
   --ui-bg-elevated: var(--ui-color-neutral-800);
   --ui-bg-accented: var(--ui-color-neutral-800);
   --ui-border-muted: var(--ui-color-neutral-900);
+  --ui-dots: var(--ui-color-neutral-800);
 }
